@@ -9,12 +9,12 @@
 %define		kfname		kquickimageditor
 Summary:	kquick image editor
 Name:		kquickimageeditor
-Version:	0.6.0
+Version:	0.7.0
 Release:	1
 License:	BSD 2 Clause/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/kquickimageeditor/%{name}-%{version}.tar.xz
-# Source0-md5:	55b77ed06675e2c57f4a2317a998ce75
+# Source0-md5:	003a4bb3cacb59e4321e215e79377723
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= 5.15.10
 BuildRequires:	Qt6Gui-devel >= 5.15.10
@@ -83,4 +83,3 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/cmake/KQuickImageEditor
 %{_libdir}/qt6/mkspecs/modules/qt_KQuickImageEditor.pri
 %{_includedir}/KQuickImageEditor
-%{_includedir}/kquickimageeditor
