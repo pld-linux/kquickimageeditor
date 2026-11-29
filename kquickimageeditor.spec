@@ -9,12 +9,12 @@
 %define		kfname		kquickimageditor
 Summary:	kquick image editor
 Name:		kquickimageeditor
-Version:	0.7.0
+Version:	0.7.0.1
 Release:	1
 License:	BSD 2 Clause/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/kquickimageeditor/%{name}-%{version}.tar.xz
-# Source0-md5:	003a4bb3cacb59e4321e215e79377723
+# Source0-md5:	eb797cc817b864b4f8af2c8a40059206
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= 5.15.10
 BuildRequires:	Qt6Gui-devel >= 5.15.10
