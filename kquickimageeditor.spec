@@ -23,6 +23,7 @@ BuildRequires:	Qt6Qml-devel >= %{qtver}
 BuildRequires:	Qt6Quick-devel
 BuildRequires:	Qt6ShaderTools-devel >= %{qtver}
 BuildRequires:	cmake >= 3.20
+BuildRequires:	kf6-kconfig-devel >= 6.13.0
 BuildRequires:	ninja
 BuildRequires:	qt6-build >= %{qtver}
 BuildRequires:	rpmbuild(macros) >= 1.164
