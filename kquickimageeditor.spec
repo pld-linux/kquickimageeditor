@@ -26,6 +26,7 @@ BuildRequires:	cmake >= 3.20
 BuildRequires:	kf6-kconfig-devel >= 6.13.0
 BuildRequires:	ninja
 BuildRequires:	qt6-build >= %{qtver}
+BuildRequires:	qt6-shadertools >= %{qtver}
 BuildRequires:	rpmbuild(macros) >= 1.164
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
