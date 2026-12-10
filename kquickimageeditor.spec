@@ -5,7 +5,7 @@
 # TODO:
 # - runtime Requires if any
 
-%define		qtver		5.15.2
+%define		qtver		6.8.0
 %define		kfname		kquickimageditor
 Summary:	kquick image editor
 Name:		kquickimageeditor
@@ -16,11 +16,12 @@ Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/kquickimageeditor/%{name}-%{version}.tar.xz
 # Source0-md5:	eb797cc817b864b4f8af2c8a40059206
 URL:		http://www.kde.org/
-BuildRequires:	Qt6Core-devel >= 5.15.10
-BuildRequires:	Qt6Gui-devel >= 5.15.10
-BuildRequires:	Qt6Network-devel >= 5.15.10
-BuildRequires:	Qt6Qml-devel >= 5.15.10
+BuildRequires:	Qt6Core-devel >= %{qtver}
+BuildRequires:	Qt6Gui-devel >= %{qtver}
+BuildRequires:	Qt6Network-devel >= %{qtver}
+BuildRequires:	Qt6Qml-devel >= %{qtver}
 BuildRequires:	Qt6Quick-devel
+BuildRequires:	Qt6ShaderTools-devel >= %{qtver}
 BuildRequires:	cmake >= 3.20
 BuildRequires:	ninja
 BuildRequires:	qt6-build >= %{qtver}
